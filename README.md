@@ -1,11 +1,27 @@
-<div align="center">
+# ZEVAR Digital Agency Website
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Interactive 3D architectural web experience and agency showcase for **ZEVAR** (Calicut, Kerala, India), built with React 19, TypeScript, Tailwind CSS v4, Three.js, GSAP ScrollTrigger, and Motion.
 
-  <h1>Built with AI Studio</h2>
+## Local Development
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```bash
+npm install
+npm run dev
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Type Check, Unit Tests & Production Build
 
-</div>
+```bash
+npm run lint
+npm test
+npm run build
+```
+
+Production static assets are emitted to `dist/`.
+
+## Deploy on Vercel
+
+1. Import this project into Vercel (or run `npx vercel --prod`).
+2. Framework Preset: **Vite** (`vercel.json` is included and preconfigured).
+3. Build Command: `npm run build`
+4. Output Directory: `dist`

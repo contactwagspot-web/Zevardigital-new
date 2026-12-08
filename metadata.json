@@ -1,0 +1,6 @@
+{
+  "name": "ZEVAR",
+  "description": "Cinematic 3D architectural, sculptural, and digital world foundation for ZEVAR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
